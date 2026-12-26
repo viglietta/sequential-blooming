@@ -1,0 +1,20 @@
+Uninterrupted sequential blooming of convex polyhedra is PSPACE-complete
+Giovanni Viglietta
+
+Vendor/ConvexUnfolding and Vendor/Complexity contain the required Lean modules from Robert D.
+Barish's Convex-Polyhedron-Edge-Unfolding-Complexity, revision
+677dfa5392cb638bca0f3b88beebcb65cc6cf3a5.
+https://github.com/RBarish-UTokyo/Convex-Polyhedron-Edge-Unfolding-Complexity
+
+Copyright (c) 2026 Robert D. Barish.
+Distributed under the Apache License, Version 2.0, included in
+LICENSE-Barish.
+
+Bridge/BoxController.lean, Bridge/BoxSimulation.lean and
+Bridge/GuardedMacros.lean adapt Barish's stack-machine proofs from
+Vendor/Complexity/StackCompiler.lean,
+Vendor/Complexity/StackPop.lean and
+Vendor/Complexity/StackSimulation.lean.
+
+The remaining third-party modules retain their copyright notices.
+Their licenses are included in the licenses directory.

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the formal proof and include its release URL."
+title: "Uninterrupted sequential blooming of convex polyhedra is PSPACE-complete"
+type: software
+authors:
+  - family-names: "Viglietta"
+    given-names: "Giovanni"
+repository-code: "https://github.com/viglietta/sequential-blooming"
+url: "https://github.com/viglietta/sequential-blooming/releases/tag/proof"
+keywords:
+  - convex polyhedra
+  - edge unfolding
+  - blooming
+  - NP-hardness
+  - PSPACE-completeness
+  - Lean 4
