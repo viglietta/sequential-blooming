@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the formal proof and include its release URL."
+title: "Uninterrupted sequential blooming of convex polyhedra is PSPACE-complete"
+type: software
+authors:
+  - family-names: "Viglietta"
+    given-names: "Giovanni"
+repository-code: "https://github.com/viglietta/sequential-blooming"
+url: "https://github.com/viglietta/sequential-blooming/releases/tag/proof"
+abstract: >-
+  A convex polyhedron with 71 faces has a net for which exactly one
+  interruption is necessary and sufficient in a sequential blooming.
+  Deciding whether an uninterrupted sequential blooming exists is
+  PSPACE-complete. If each hinge must open exactly once, the problem
+  is NP-hard. Both hardness results hold with 7 leaves in the hinge
+  tree and 6 leaves in the cut tree.
+keywords:
+  - convex polyhedra
+  - edge unfolding
+  - blooming
+  - NP-hardness
+  - PSPACE-completeness
+  - Lean 4
